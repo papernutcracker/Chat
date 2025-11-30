@@ -1,0 +1,77 @@
+body {
+    background: #f1f4f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.chat-wrapper {
+    width: 1000px;
+    margin: auto;
+}
+
+.msg-row {
+    display: flex;
+    align-items: center;
+    margin: 25px 0;
+}
+
+.msg-row.left {
+    justify-content: flex-start;
+}
+
+.msg-row.right {
+    justify-content: flex-end;
+}
+
+.avatar {
+    width: 55px;
+    height: 55px;
+    margin: 0 15px;
+}
+
+.meta {
+    width: 120px;
+    text-align: left;
+    margin-right: 15px;
+}
+
+.right-meta {
+    text-align: right;
+    margin-left: 15px;
+    margin-right: 0;
+}
+
+.name {
+    font-weight: 600;
+    color: #333;
+}
+
+.time {
+    margin-top: 5px;
+    font-size: 13px;
+    color: #777;
+}
+
+.bubble {
+    padding: 20px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    width: 500px;
+}
+
+.blue {
+    background: #b8dff0;
+    padding: 20px 30px;
+    font-size: 18px;
+    width: 500px;
+    border-radius: 25px 25px 0 25px;
+}
+
+.pink {
+    background: #ffbcc9;
+    padding: 20px 30px;
+    font-size: 18px;
+    width: 500px;
+    border-radius: 25px 25px 25px 0;
+}
